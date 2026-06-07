@@ -1,0 +1,65 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# База данных
+*.sqlite3
+*.db
+
+# Переменные окружения
+.env
+.env.*
+
+# Медиафайлы (загрузки пользователей, результаты обработки)
+media/
+
+# Загруженные и обработанные изображения
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tif
+*.gif
+*.pdf
+
+# Датасеты для обучения
+new_data/
+modules/blog/new_blanc/symbol/
+
+# Модели нейросетей и энкодеры
+*.pth
+*.pkl
+*.h5
+*.onnx
+modules/blog/new_blanc/model/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Логи
+*.log
+logs/
+
+# Временные файлы обработки
+*.tmp
+*.temp
+temp/
+temp_*/
+cells/
+cells_debug/
+out/
+
+# Системное (Windows/Mac)
+Thumbs.db
+.DS_Store

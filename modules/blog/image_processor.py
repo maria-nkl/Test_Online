@@ -287,7 +287,7 @@ class ImageProcessor:
                 continue
 
             try:
-                # Извлекаем имя шаблона (например, Bushueva из Bushueva_czmgvHD_norm_1_square_2_empty.jpg)
+                # Извлекаем имя шаблона
                 template_name = filename.split('_')[0]
                 if template_name not in results:
                     results[template_name] = {}
@@ -314,7 +314,7 @@ class ImageProcessor:
                     new_path = os.path.join(output_folder, new_filename)
                     os.rename(output_path, new_path)
 
-                    # Извлекаем номер вопроса из имени файла (например, 1 из Bushueva_czmgvHD_norm_1)
+                    # Извлекаем номер вопроса из имени файла
                     question_number = int(base_name.split('_')[-1])
                     
                     if question_number not in results[template_name]:
@@ -437,7 +437,7 @@ class ImageProcessor:
             print("Предупреждение: Эталонные данные отсутствуют")
             return self._mark_all_as_incorrect(curr_data)
         
-        # Берем первый эталонный шаблон (предполагаем, что там один шаблон)
+        # Берем первый эталонный шаблон
         ref_template, ref_questions = next(iter(ref_data.items())) if ref_data else (None, {})
         
         for curr_template, curr_questions in curr_data.items():
@@ -446,7 +446,7 @@ class ImageProcessor:
             for question, answers in curr_questions.items():
                 comparison_results[curr_template][question] = {}
                 
-                # Получаем эталонные ответы для этого вопроса (из любого шаблона)
+                # Получаем эталонные ответы для этого вопроса
                 ref_answers = ref_questions.get(question, {})
                 
                 for answer, status in answers.items():
